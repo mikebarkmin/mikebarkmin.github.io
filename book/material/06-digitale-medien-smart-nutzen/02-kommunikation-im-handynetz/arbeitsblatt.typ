@@ -1,6 +1,3 @@
-# Arbeitsblatt: Wie wird ein Foto von einem Handy zum anderen geschickt?
-
-```typ
 #set page(paper: "a4", margin: 1.5cm)
 
 #let grafik(width, height, content) = {
