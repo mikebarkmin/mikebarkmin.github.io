@@ -20,7 +20,7 @@ title: "Kommunikation im Handynetz"
 
 :::typst{mode="edit"}
 ::snippet{#fonts}
-::file{path="main.typ" src="../arbeitsblatt.typ"}
+::file{dest="main.typ" src="../arbeitsblatt.typ"}
 :::
 
 ### Wie bekommt das Handy Netz?
