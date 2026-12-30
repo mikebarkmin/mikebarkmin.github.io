@@ -31,13 +31,13 @@ if (part == "both" || part == "red")
   translate([0, 0, red_z])
     color("red")
       linear_extrude(height=contour_h)
-        import("./logo_fill.svg");
+        import("logo_fill.svg");
 
 if (part == "both" || part == "white") {
   color("white")
     linear_extrude(height=h)
       offset(3)
-        import("./logo_fill.svg");
+        import("logo_fill.svg");
 
   diff() {
     translate([10, -6, 0])

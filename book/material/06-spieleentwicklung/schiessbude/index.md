@@ -16,8 +16,9 @@ Bei diesem Projekt testen die Schüler:innen zuerst ein vorgefertigtes Spiel, um
 Hier geht es zu den Schüler:innenmaterialien für das Projekt:
 https://informatik.openpatch.org/unterstufe/spieleentwicklung/schiessbude/
 
-:::typst{id="44bef84c0e964fa74ce02c86ca2613f1ca2d89f59899adb86b4b7e534eaa2831" mode="edit"}
+:::codebude{id="90e6e4ce28ac3591a1c676b619c288b2b6acc7c68f156aa07a0df945ffa5aba1" type="typst"}
 
+::snippet{#fonts}
 ::file{path="main.typ" src="praesentation.typ"}
 
 :::

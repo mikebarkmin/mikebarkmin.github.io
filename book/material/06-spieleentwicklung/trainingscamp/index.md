@@ -18,9 +18,10 @@ Falls die Schüler:innen mal das Interesse verlieren, eignet sich \#Mausprobiert
 
 ## Materialien
 
-:::typst{mode="edit"}
+:::codebude{id="4a47152fd810021e7d20d8c50ad594e6da3fdea0b8cf72cc0bd95d99dd3aed69" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 
 ::file{path="main.typ" src="./arbeitsblatt.typ"}
 

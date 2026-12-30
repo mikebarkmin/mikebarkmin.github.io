@@ -15,7 +15,7 @@ module einkaufschip() {
     translate([-9.3, -9.5, h])
       linear_extrude(height=contour_h)
         scale([0.5, 0.5, 1])
-          import("./logo_fill.svg");
+          import("logo_fill.svg");
 
     translate([0, 2, 0]) {
       translate([0, -5, h])

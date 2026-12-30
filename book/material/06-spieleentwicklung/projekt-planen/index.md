@@ -69,18 +69,20 @@ Die Arbeitsblätter werden von mir eingesammelt und dienen als Grundlage für di
 
 ### Präsentationsfolien
 
-:::typst{mode="edit"}
+:::codebude{id="613dc0d885a574488b67a184dc54475692eed9d3f07ec3faa9b3e435e65ed2f1" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="praesentation.typ"}
 
 :::
 
 ### Arbeitsblatt "Game Center erkunden"
 
-:::typst{mode="edit"}
+:::codebude{id="e6c67dd982d5524988c91bc698f4fe81d81020e2631fb323d390241766458332" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt-gamecenter.typ"}
 
 :::
@@ -88,9 +90,10 @@ Die Arbeitsblätter werden von mir eingesammelt und dienen als Grundlage für di
 
 ### Arbeitsblatt „Projekt Planen“
 
-:::typst{mode="edit"}
+:::codebude{id="6f5d64d544ad4e5c2a44e3f805247042e7375608fa6d72e53d64d487d063c6b5" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt.typ"}
 
 :::
@@ -98,9 +101,10 @@ Die Arbeitsblätter werden von mir eingesammelt und dienen als Grundlage für di
 
 #### Beispiel für ausgefülltes Arbeitsblatt
 
-:::typst{mode="edit"}
+:::codebude{id="e84dea10901eed58a6303d88162907b431fa974c24d5e4ed544f6be246b894d1" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt-beispiel.typ"}
 
 :::
@@ -111,9 +115,10 @@ Die Informationstext sind mit Claude Sonnet 4.6 erstellt und von mir überarbeit
 
 ::::collapsible{title="Ablauf Spielentwicklung"}
 
-:::typst{mode="edit"}
+:::codebude{id="10815d5f09fc42eedfbabd546b5954ad3d0d8ef0b82cc40936610c0b682d85ab" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="ablauf-spieleentwicklung.typ"}
 
 :::
@@ -122,9 +127,10 @@ Die Informationstext sind mit Claude Sonnet 4.6 erstellt und von mir überarbeit
 
 ::::collapsible{title="Berufe Spieleentwicklung"}
 
-:::typst{mode="edit"}
+:::codebude{id="b8727ed7d797a0e6aea58cdbb629d6d63097968245bf57a9f2f4d23df39c1d41" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="berufe-spieleentwicklung.typ"}
 
 :::
@@ -133,9 +139,10 @@ Die Informationstext sind mit Claude Sonnet 4.6 erstellt und von mir überarbeit
 
 ::::collapsible{title="Geschichte Spieleentwicklung"}
 
-:::typst{mode="edit"}
+:::codebude{id="7b7cf460ad1679a72ff26c9e78f48329081abd05a840f33df5bbdb288ebdf6d0" type="typst"}
 
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="geschichte-spieleentwicklung.typ"}
 
 :::

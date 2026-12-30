@@ -18,7 +18,7 @@ title: "Kommunikation im Handynetz"
 
 ### Wie wird ein Foto von einem Handy zu einem anderen Handy geschickt?
 
-:::typst{mode="edit"}
+:::codebude{id="26543b07a862885b7ff61d69f92f0be8f23ab033df51ba224d94cdffe713dea7" type="typst"}
 ::snippet{#fonts}
 ::file{path="main.typ" src="arbeitsblatt.typ"}
 :::

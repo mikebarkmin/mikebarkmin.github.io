@@ -18,8 +18,9 @@ Am Ende können die Schüler:innen neue Level oder ähnliches hinzufügen.
 Hier geht es zu den Schüler:innenmaterialien für das Projekt:
 https://informatik.openpatch.org/unterstufe/spieleentwicklung/labyrinth/
 
-:::typst{id="44bef84c0e964fa74ce02c86ca2613f1ca2d89f59899adb86b4b7e534eaa2831" mode="edit"}
+:::codebude{id="dfef756a197d9073b35d47809527cf28640d2ba7bee105f59635a97874a91e14" type="typst"}
 
+::snippet{#fonts}
 ::file{path="main.typ" src="praesentation.typ"}
 
 :::

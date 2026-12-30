@@ -14,7 +14,7 @@ Ich lasse meine Schüler:innen immer anonym am Informatikbiber-Wettbewerb teilne
 
 Hier ist ein Typst-Dokument, das aus einer CSV-Datei ein PDF erstellt, welches man zum Bedrucken der Blank-Urkunden verwenden kann.
 
-:::typst{id="biber-urkunden" mode="edit"}
+:::codebude{id="biber-urkunden" type="typst"}
 ::snippet{#fonts}
 ::file{path="main.typ" src="urkunden.typ"}
 :::

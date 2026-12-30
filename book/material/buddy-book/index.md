@@ -14,7 +14,7 @@ Das ist eine Vorlage für ein Buddybook, welches die Schüler:innen eigenständi
 
 - Lizenz: [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 
-:::typst{mode="edit"}
+:::codebude{id="d59c0bdd1dd77799b2b8e7fdd118693457fe893e246608ac6abae75c266671d2"}
 
 ```typ
 #set page(paper: "a4", flipped: true, margin: 0pt)

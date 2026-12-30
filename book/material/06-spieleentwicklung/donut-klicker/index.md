@@ -24,7 +24,7 @@ Abschließend werden Verbesserungsvorschläge gesammelt und die Schüler:innen d
 Hier geht es zu den Schüler:innenmaterialien für das Projekt:
 https://informatik.openpatch.org/unterstufe/spieleentwicklung/donut-klicker/
 
-:::typst{mode="edit"}
+:::codebude{id="ae1faa16855392550433ddb6bd3fbb2bfefc1a830ca175d700141f6ec6e9af84" type="typst"}
 
 ::snippet{#fonts}
 

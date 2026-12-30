@@ -17,4 +17,4 @@ color("white")
 translate([-1,-0.5,lh])
 linear_extrude(height=h)
 scale(0.11)
-import("./koala.svg", center=true);
+import("koala.svg", center=true);

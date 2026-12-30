@@ -68,35 +68,40 @@ Jede Gruppe erstellt ein Verbraucherplakat „Der sichere Staubsaugroboter" mit:
 
 ### Präsentation
 
-:::typst{mode="edit"}
+:::codebude{id="7b6285115a4ffa7256fc421b1ede9a1398ba8526fb15b4bd59023f6cd9a1bd1c" type="typst"}
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="praesentation.typ"}
 :::
 
 ### Arbeitsblatt: Marktanalyse
 
-:::typst{mode="edit"}
+:::codebude{id="7d9a9025359034d4c816b0cfc2a9c5373fadb2f984e461cdb7eff9c9602dd4f8" type="typst"}
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt-marktanalyse.typ"}
 :::
 
 ### Arbeitsblatt: Videoanalyse
 
-:::typst{mode="edit"}
+:::codebude{id="c40990b1fc07131118c812c9ace389849a003b9d111ea21b7021486dd629876d" type="typst"}
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt-video.typ"}
 :::
 
 ### Arbeitsblatt: BSI-Empfehlungen
 
-:::typst{mode="edit"}
+:::codebude{id="4b6aa0b8de94b9b4535eadaf7852cd6e770bef32d65783c83ccf440cbf5b57d8" type="typst"}
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt-bsi.typ"}
 :::
 
 ### Arbeitsblatt: Datenschutz-Check
 
-:::typst{mode="edit"}
+:::codebude{id="e218bb11058e9d06841d497f514d942aeeaf82cb0251fa1ac5cbe2bbaf9f6370" type="typst"}
 ::snippet{#fonts}
+::snippet{#emoji}
 ::file{path="main.typ" src="arbeitsblatt-datenschutz-check.typ"}
 :::

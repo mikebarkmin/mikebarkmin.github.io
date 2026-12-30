@@ -6,7 +6,7 @@ h = 1 - contour_h;
 
 module logo() {
   scale([1, 1, 1])
-    import("./logo_fill.svg");
+    import("logo_fill.svg");
 }
 
 cyl(d=52, h=h, anchor=BOTTOM);
